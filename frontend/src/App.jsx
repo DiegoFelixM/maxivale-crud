@@ -3,7 +3,7 @@ import './App.css';
 
 function App() {
 
-  const API = 'http://localhost:3001/api/proveedores';
+  const API = 'http://3.142.96.20:3001/api/proveedores';
 
   const [proveedores, setProveedores] = useState([]);
 
